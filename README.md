@@ -3,7 +3,7 @@
 **一个样板驱动的 Apple Keynote 自动化 Skill**：让 AI agent（Claude Code / Antigravity 等）以一份现成 `.key` 为设计样板整页克隆改稿，或对正在开着的文稿做"指哪打哪"的细节修改。产出的每一页都是**原生可编辑的 Keynote 对象**，版式、字体、配色与样板完全一致——AI 只换内容，不发明设计。
 
 ```bash
-git clone https://github.com/<owner>/keynote-clone-deck.git ~/.claude/skills/keynote-clone-deck
+git clone https://github.com/WarteToni/keynote-clone-deck.git ~/.claude/skills/keynote-clone-deck
 ```
 
 ## 为什么
